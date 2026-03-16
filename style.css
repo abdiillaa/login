@@ -1,0 +1,95 @@
+body{
+    background: url(https://cdn.bhdw.net/im/clive-rosefield-and-jill-warrick-from-final-fantasy-xvi-wallpaper-119747_w635.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    background-clip: border-box;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+form{
+    background-color: rgba(0, 0, 0, 0.2);
+    
+    backdrop-filter: blur(3px);
+    
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(189, 6, 6, 0.1);
+    width: 300px;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input:hover,
+button:hover{
+    border-color: #167c08;
+}
+input[type="text"],
+input[type="password"]{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+input[type="radio"]{
+    margin-right: 5px;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #0056b3;
+}
+label[for="repass"]{
+    margin-top: 10px;
+}
+label[for="repass"]::after{
+    content: " (повторите пароль)";
+    font-weight: normal;
+    color: #888;
+    font-size: 0.9em;
+}
+
+label[for=state]{
+    margin-top: 10px;
+}
+label[for=state]::before{
+    content: "Пол:";
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+label[for=state]::after{
+    content: "";
+}
+input[type="radio"]{
+    margin-right: 5px;
+}
+input[type="radio"] + label{
+    margin-right: 15px;
+}
+submit{
+    width: 100%;
+    padding: 10px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+submit:hover{
+    background-color: #0056b3;
+}
+
